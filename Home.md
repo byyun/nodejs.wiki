@@ -19,6 +19,12 @@
 ```
 V8 engine을 사용, EVENT-DRIVEN이라는 javascript 개발 방식과 non-blocking IO 컴퓨터의 입출력 방식을 결합하여 nodejs 가 이뤄짐.
 ```
+```
+nodejs의 경쟁자 - 파이썬, php, java와 같이 server side에서 동작하는 언어
+```
+```
+장점 - V8 engine 을 사용하므로 속도, 퍼포먼스 관련된 속도가 좋음. web과 server에서 javascript를 사용한다는 장점
+```
 
 > ex
 ```
