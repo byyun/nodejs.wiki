@@ -29,6 +29,10 @@ sort라는 함수에 인자로 다른 함수를 전달했고, 전달된 함수�
 a = [3,1,2]; a.sort(funtion(v1, v2){return v2-v1};); console.log(a);
 콜백함수는 익명함수라고도 함.
 
+==> function sort(callback){callback();}; 
+    sort(function(){console.log('Hello Callback')};
+
+    Hello Callback
 ```
 
 > w3school.com 발췌
