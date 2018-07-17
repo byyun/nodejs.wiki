@@ -1,6 +1,6 @@
 >참고
 ```
-**https://underscorejs.org/**
+*https://underscorejs.org/*
 ```
 
 >설치
