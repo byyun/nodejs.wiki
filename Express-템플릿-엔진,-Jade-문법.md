@@ -46,3 +46,8 @@ var lis = '';
   </html>`;
   res.send(output);
 ```
+***
+>jade
+```
+jade 에서 javascript의 문법 (ex: for문) 을 쓰려면 jade 안에서 약속한 -(마이너스)를 앞에 붙혀줘야함
+```
