@@ -4,7 +4,10 @@ http://expressjs.com/ko/guide/using-template-engines.html
 ```
 >설치
 ```
-$ npm install pug --save or $ npm install jade --save
+npm install jade --save  or npm install pug --save 
+
+express에 세팅
+app.set('view engine', 'jade'); //사용할 템플릿 엔진을 Express에게 알리는 명령.
 ```
 ```
 html
