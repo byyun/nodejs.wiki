@@ -1,6 +1,7 @@
 >참고
 ```
 http://expressjs.com/ko/guide/using-template-engines.html
+http://jade-lang.com/
 ```
 >설치
 ```
