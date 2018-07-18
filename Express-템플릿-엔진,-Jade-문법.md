@@ -7,8 +7,9 @@ http://expressjs.com/ko/guide/using-template-engines.html
 npm install jade --save  or npm install pug --save 
 
 express에 세팅
-app.set('view engine', 'jade'); //사용할 템플릿 엔진을 Express에게 알리는 명령.
-app.set('views', './views') // jade 를 사용할 템플릿 디렉토리를 지정 해주어야함.
+app.set('view engine', 'jade'); //사용할 템플릿 엔진을 Express에게 알리는 명령. jade라는 확장 파일을 세팅
+app.set('views', './views') // jade 를 사용할 views 템플릿 디렉토리를 지정 해주어야함.
+app.locals.pretty = true; // jade 문법은 들여쓰기에 의해 코드가 작성되는데 그것을 자동으로 이쁘게 만들어주도록 세팅
 app.get('/template', function(req, res) {
   res.render('temp'); //템플릿엔진을 사용하는 템플릿 소스를 읽어옴(렌더링), temp.jade파일을 웹페이지로 렌더링해서 전송한다는 뜻
 })
@@ -50,4 +51,5 @@ var lis = '';
 >jade
 ```
 jade 에서 javascript의 문법 (ex: for문) 을 쓰려면 jade 안에서 약속한 -(마이너스)를 앞에 붙혀줘야함
+변수는 =(이퀄)을 붙혀줘야함. 변수는 jade 밖(jade를 사용하는 Express)에서 값을 주입시켜줘야함.
 ```
