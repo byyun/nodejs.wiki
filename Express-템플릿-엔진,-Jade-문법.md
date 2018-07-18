@@ -1,3 +1,11 @@
+>참고
+```
+http://expressjs.com/ko/guide/using-template-engines.html
+```
+>설치
+```
+$ npm install pug --save or $ npm install jade --save
+```
 ```
 html
  head
